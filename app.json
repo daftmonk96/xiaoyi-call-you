@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "AI Phone Assistant",
+    "slug": "ai-phone-assistant",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "ai-phone-assistant",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.aiphone.assistant",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "用于通话时语音输入与 AI 对话",
+        "UIBackgroundModes": ["audio"]
+      }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-av",
+        {
+          "microphonePermission": "用于通话时语音输入与 AI 对话"
+        }
+      ]
+    ]
+  }
+}
